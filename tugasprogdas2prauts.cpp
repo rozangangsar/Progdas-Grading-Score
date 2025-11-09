@@ -5,6 +5,7 @@ using namespace std;
 
 struct studentType {
     string studentFName;
+    string studentLName;
     int testScore;
     char grade;
 };
@@ -31,6 +32,7 @@ int main() {
     return 0;
 }
 
+// Function a: Read students' data into the array
 void readStudentData(studentType students[], int size) {
     cout << "Enter student data (First Name, Last Name, Test Score):" << endl;
     cout << "================================================" << endl;
@@ -49,6 +51,7 @@ void readStudentData(studentType students[], int size) {
     }
 }
 
+// Function b: Assign the relevant grade to each student
 void assignGrades(studentType students[], int size) {
     for (int i = 0; i < size; i++) {
         if (students[i].testScore >= 90) {
@@ -69,6 +72,7 @@ void assignGrades(studentType students[], int size) {
     }
 }
 
+// Function c: Find the highest test score
 int findHighestScore(studentType students[], int size) {
     int highest = students[0].testScore;
     
@@ -81,6 +85,7 @@ int findHighestScore(studentType students[], int size) {
     return highest;
 }
 
+// Function d: Print the names of students having the highest test score
 void printHighestScorers(studentType students[], int size, int highestScore) {
     for (int i = 0; i < size; i++) {
         if (students[i].testScore == highestScore) {
